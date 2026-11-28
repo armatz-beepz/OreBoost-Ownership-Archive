@@ -57,7 +57,7 @@ All feature identifiers, distribution values, and structure were designed and wr
 2. Open it with Minecraft Bedrock (it will import automatically)
 3. Create a **new world** or explore new chunks
 4. Go to **Behavior Packs** → Activate **Ore Boost Dense Peaks**
-5. Enable the experiment: **Creation of Custom Biomes** (or Custom Biomes)
+5. Enable the experiment: **Creation of Custom Biomes** (or Custom Biomes)or activate all of them
 6. Start playing
 
 > Important: Already generated chunks will **not** receive the boost. Only new terrain is affected.
@@ -66,7 +66,7 @@ All feature identifiers, distribution values, and structure were designed and wr
 
 ## Compatibility
 
-- Minecraft Bedrock Edition 1.21+
+- Minecraft Bedrock Edition 1.26.60+
 - Singleplayer & Realms
 - Mobile, Windows, Console
 
@@ -105,5 +105,3 @@ Do **not** reupload or claim this add-on as your own without permission.
 If you find any issues or want adjustments (more/less dense, different ores, etc.), feel free to leave a comment on the post.
 
 Thank you for downloading!
-# OreBoost-Ownership-Archive
--
